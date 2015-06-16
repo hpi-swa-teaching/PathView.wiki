@@ -2,7 +2,7 @@
 
 * Smalltalk idioms
 * No point at end of method
-* access instance variables directly inside a class, if you want to access them from the outside generate getters and setters
+* access instance variables using `self` keyword (WE DO NOT ACTIVELY CHANGE EVERY OCCURENCE, BUT CORRECT THE CODE ONCE WE READ A METHOD USING IT WRONG)
 
 
 ###Tests Standards###
