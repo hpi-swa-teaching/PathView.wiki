@@ -3,6 +3,7 @@
 * Smalltalk idioms
 * No point at end of method
 * access instance variables using `self` keyword (WE DO NOT ACTIVELY CHANGE EVERY OCCURENCE, BUT CORRECT THE CODE ONCE WE READ A METHOD USING IT WRONG)
+* add class comments to the classes you worked with
 
 
 ###Tests Standards###
