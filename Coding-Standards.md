@@ -1,5 +1,14 @@
 ###Code Standards###
 
+How every method should look like:
+```smalltalk
+methodName
+"method comment"
+
+| temp vars |
+statements 
+```
+
 * Smalltalk idioms
 * No point at end of method
 * access instance variables using `self` keyword (WE DO NOT ACTIVELY CHANGE EVERY OCCURENCE, BUT CORRECT THE CODE ONCE WE READ A METHOD USING IT WRONG)
