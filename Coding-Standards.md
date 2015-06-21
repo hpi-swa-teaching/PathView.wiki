@@ -13,8 +13,20 @@ statements
 * No point at end of method
 * access instance variables using `self` keyword (WE DO NOT ACTIVELY CHANGE EVERY OCCURENCE, BUT CORRECT THE CODE ONCE WE READ A METHOD USING IT WRONG)
 * add class comments to the classes you worked with
-* choose expressiv and descriptive method names, which doesn't exist in the system already
+* choose expressive and descriptive method names, which doesn't exist in the system already
 
+* Try to only have one return value, e.g do
+
+```smalltalk
+^ someBoolean
+  ifTrue: [ someValue ]
+  ifFalse: [ someOtherValue ]
+```
+instead of
+```smalltalk
+someBoolean ifTrue: [ ^ someValue ]
+^ someOtherValue
+```
 
 ###Tests Standards###
 
