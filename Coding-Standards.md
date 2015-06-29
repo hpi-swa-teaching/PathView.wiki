@@ -32,7 +32,21 @@ someBoolean ifTrue: [ ^ someValue ]
 
 * Only one feature tested in a test
 * No nested asserts
-* Use no indentation for nested `mock`
+* Use no indentation for nested mocks do
+
+```smalltalk
+self mock: #chooseFrom:title: of: UIManager default class toReturn: moreThanOneClass during: [
+self mock: #getClasses of: instance class toReturn: collectionWithTestClass during: [
+...
+```
+
+instead of
+
+```smalltalk
+self mock: #chooseFrom:title: of: UIManager default class toReturn: moreThanOneClass during: [
+	self mock: #getClasses of: instance class toReturn: collectionWithTestClass during: [
+...
+```
 
 ###Process Standards###
 
