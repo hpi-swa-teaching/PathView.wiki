@@ -11,7 +11,7 @@ statements
 
 * Smalltalk idioms
 * No point at end of method
-* access instance variables using `self` keyword (WE DO NOT ACTIVELY CHANGE EVERY OCCURENCE, BUT CORRECT THE CODE ONCE WE READ A METHOD USING IT WRONG)
+* access instance variables using `self` keyword
 * add class comments to the classes you worked with
 * choose expressive and descriptive method names, which don´t already exist in the system
 
