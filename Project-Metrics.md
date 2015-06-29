@@ -2,6 +2,7 @@
 
 * First Commit on **6th March 2012** (Path-View, Path-Core, Path-Harvester,...) by Tim Felgentreff
 * **8 different Persons** committed to the whole path-view surrounding (including Tests and Harvester): mp, esec, BS, vkirilichev, tfel, pt, ag, sp
+* **15 different Persons** acknowledged for the whole Path-Tools project
 
 ## Amounts
 
