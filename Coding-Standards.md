@@ -32,6 +32,7 @@ someBoolean ifTrue: [ ^ someValue ]
 
 * Only one feature tested in a test
 * No nested asserts
+* Use no indentation for nested `mock`
 
 ###Process Standards###
 
