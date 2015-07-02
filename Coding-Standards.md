@@ -10,8 +10,8 @@ statements
 ```
 
 * Smalltalk idioms
-* No point at end of method
-* access instance variables using messages
+  * No point at end of method
+  * access instance variables using messages
 * add class comments to the classes you worked with
 * choose expressive and descriptive method names, which don´t already exist in the system
 
